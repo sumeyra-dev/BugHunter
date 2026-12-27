@@ -2,7 +2,7 @@
 
 > **FIND THE BUG. FIX THE CODE. LEVEL UP.**
 
-**BUG HUNTER**, yazılım mühendisliği dersi için geliştirilmiş, koyu lacivert/mor/neon mavi temalı, Türkçe arayüzlü eğitici bir **C# Windows Forms** masaüstü oyunudur.
+**BUG HUNTER**, yazılım mühendisliği-görsel programlama dersi için geliştirilmiş,Türkçe arayüzlü eğitici bir **C# Windows Forms** masaüstü oyunudur.
 
 ---
 
